@@ -19,6 +19,8 @@ English &nbsp;&nbsp;|&nbsp;&nbsp; [Indonesia](./README_ID.md) &nbsp;&nbsp;|&nbsp
 
 ![image](https://github.com/pionxzh/chatgpt-exporter/assets/9910706/1c864670-7912-4484-b4be-bdf5dde51557)
 
+Before sharing an export, try a sample chat containing a code block, a table and two consecutive prompts. Reopen the saved file and check turn order, indentation and any links. Use the [source](src), [package scripts](package.json) and [change log](CHANGELOG.md) to identify which build produced it.
+
 ## Install
 
 ### Prerequisites
